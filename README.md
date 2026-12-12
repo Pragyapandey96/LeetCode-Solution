@@ -64,6 +64,7 @@
 | [2395-find-subarrays-with-equal-sum](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2465-number-of-distinct-averages](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/2465-number-of-distinct-averages) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -158,6 +159,7 @@
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/1539-kth-missing-positive-number) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Sorting
 |  |
@@ -323,6 +325,7 @@
 | ------- |
 | [1051-height-checker](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/1051-height-checker) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Interactive
 |  |
 | ------- |
