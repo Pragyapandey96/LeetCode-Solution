@@ -35,6 +35,7 @@
 | [0523-continuous-subarray-sum](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0645-set-mismatch) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0875-koko-eating-bananas) |
@@ -88,6 +89,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0645-set-mismatch) |
 | [0888-fair-candy-swap](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0888-fair-candy-swap) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/2395-find-subarrays-with-equal-sum) |
@@ -174,6 +176,7 @@
 | [0075-sort-colors](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0645-set-mismatch](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0645-set-mismatch) |
 | [0888-fair-candy-swap](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0888-fair-candy-swap) |
 | [0977-squares-of-a-sorted-array](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/1051-height-checker) |
@@ -305,6 +308,7 @@
 | ------- |
 | [0190-reverse-bits](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0190-reverse-bits) |
 | [0287-find-the-duplicate-number](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0287-find-the-duplicate-number) |
+| [0645-set-mismatch](https://github.com/Pragyapandey96/LeetCode-Solution/tree/master/0645-set-mismatch) |
 ## Matrix
 |  |
 | ------- |
